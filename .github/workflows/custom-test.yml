@@ -148,7 +148,7 @@ jobs:
     runs-on: ubuntu-latest
     needs: [sigstore-python]
     steps:
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
 
       - name: Install sigstore-js
         run: npm install -g @sigstore/cli
@@ -220,7 +220,7 @@ jobs:
     needs: [sigstore-python]
     steps:
       - name: Set up Ruby
-        uses: ruby/setup-ruby@v1.345.0
+        uses: ruby/setup-ruby@v1.346.0
         with:
           ruby-version: 3.2
 

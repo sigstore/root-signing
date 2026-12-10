@@ -23,7 +23,7 @@ workflows:
         - 'google-github-actions/setup-gcloud@v3.0.1'
     '.github/workflows/lint.yml':
         - 'actions/checkout@v7.0.1'
-        - 'reviewdog/action-actionlint@v1.84.1'
+        - 'reviewdog/action-actionlint@v1.85.0'
         - 'zizmorcore/zizmor-action@v0.9.2'
     '.github/workflows/online-sign.yml':
         - 'actions/create-github-app-token@v3.4.0'
@@ -167,9 +167,9 @@ dependencies:
         commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
         owner_id: 67707773
         repo_id: 421101922
-    'reviewdog/action-actionlint@v1.84.1':
-        ref: 'v1.84.1'
-        commit: 'sha1-ae857e78c1b42b3d0a49637181b09d3d56d402b4'
+    'reviewdog/action-actionlint@v1.85.0':
+        ref: 'v1.85.0'
+        commit: 'sha1-21b0d2b49e827194ccb5d015624c00b5a84c093b'
         owner_id: 48765237
         repo_id: 385059686
     'ruby/setup-ruby@v1.346.0':

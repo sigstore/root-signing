@@ -19,11 +19,12 @@ event changes, sign and create a PR for their signature once per signing event.
 
 ### Yubikey configuration
 
-Generate a PIV Digital Signature key on your hardware key if you don't have one yet.
+Generate a PIV Digital Signature key on your hardware key: See 
+[Yubikey PIV setup](https://github.com/theupdateframework/tuf-on-ci/blob/main/docs/YUBIKEY-PIV-SETUP.md).
 
-Using [Yubikey Manager](https://www.yubico.com/support/download/yubikey-manager/)
-this is possible in _Applications -> PIV -> Configure certificates -> Digital signature_.
-Another option is `cosign piv-tool`.
+Note that one Yubikey can contain multiple PIV signing keys:
+* if you're adding an additional key, do not reset the whole Yubikey just add another signing certificate
+* make note of the signing vertificate slot you use (default is 9c).
 
 ### Software install
 

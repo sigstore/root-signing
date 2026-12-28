@@ -27,7 +27,7 @@ jobs:
           permission-actions: write
 
       - id: online-sign
-        uses: theupdateframework/tuf-on-ci/actions/online-sign@v0.21.0
+        uses: theupdateframework/tuf-on-ci/actions/online-sign@v0.22.0
         with:
           token: ${{ steps.app-token.outputs.token || secrets.GITHUB_TOKEN }}
           gcp_workload_identity_provider: 'projects/163070369698/locations/global/workloadIdentityPools/github-actions-pool/providers/github-actions-provider'
@@ -42,7 +42,7 @@ jobs:
       issues: 'write' # for modifying Issues
     steps:
       - name: Update the issue for the workflow
-        uses: theupdateframework/tuf-on-ci/actions/update-issue@v0.21.0
+        uses: theupdateframework/tuf-on-ci/actions/update-issue@v0.22.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           success: ${{ !contains(needs.*.result, 'failure') }}
